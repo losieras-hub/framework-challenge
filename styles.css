@@ -1,0 +1,126 @@
+:root {
+    --pico-background-color: #10152D;
+    --pico-color: #F8F4FF;
+    --pico-primary: #FF4FA3;
+    --pico-primary-hover: #55DDF5;
+    --pico-primary-focus: rgba(255, 79, 163, 0.3);
+    --pico-primary-inverse: #10152D;
+    --pico-card-background-color: #222C50;
+    --pico-muted-color: #B7BEDB;
+    --pico-border-color: #394568;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: #10152D;
+    color: #F8F4FF;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #171D3B;
+    border-bottom: 2px solid #FF4FA3;
+    padding: 15px;
+}
+
+nav a {
+    color: #55DDF5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FF4FA3;
+    text-shadow: 0 0 10px #FF4FA3;
+}
+
+h1, h2, h3 {
+    color: #FF4FA3;
+    text-shadow: 0 0 12px rgba(255, 79, 163, 0.5);
+}
+
+section {
+    padding: 30px;
+}
+
+article {
+    background-color: #222C50;
+    border: 1px solid #55DDF5;
+    padding: 20px;
+}
+
+button {
+    background-color: #FF4FA3;
+    border-color: #FF4FA3;
+    color: #10152D;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #55DDF5;
+    border-color: #55DDF5;
+    color: #10152D;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: #171D3B;
+    border-top: 2px solid #55DDF5;
+    padding: 30px;
+    text-align: center;
+}
+
+main {
+    text-align: center;
+}
+
+section {
+    text-align: center;
+}
+
+article {
+    text-align: center;
+}
+
+nav ul {
+    justify-content: center;
+}
+
+footer {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    list-style: none;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
